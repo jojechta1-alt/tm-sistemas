@@ -1,0 +1,12 @@
+{
+  "name": "tm-sistemas-web",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Sitio web de TM Sistemas: consultoría informática y software a medida (Vercel + Neon Postgres)",
+  "engines": { "node": ">=20" },
+  "scripts": { "dev": "vercel dev" },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4",
+    "nodemailer": "^6.9.16"
+  }
+}
