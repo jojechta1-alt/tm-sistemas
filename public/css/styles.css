@@ -1,0 +1,54 @@
+:root {
+  --navy: #0A2540;      /* confianza, seriedad */
+  --azul: #1F6FEB;      /* tecnología, fiabilidad */
+  --turquesa: #12B5A6;  /* innovación, crecimiento */
+  --naranja: #FF8A1F;   /* acción: solo botones principales */
+  --fondo: #F4F7FB;
+  --texto: #1B2B3C;
+  --bs-primary: var(--azul);
+  --bs-body-font-family: 'Nunito Sans', system-ui, sans-serif;
+  --bs-body-color: var(--texto);
+}
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body { background: #fff; line-height: 1.65; }
+h1, h2, h3, h4, h5, .navbar-brand { font-family: 'Sora', sans-serif; letter-spacing: -0.01em; }
+p { max-width: 68ch; }
+
+.navbar { background: var(--navy); }
+.navbar .nav-link { color: #cfdcec; }
+.navbar .nav-link:hover, .navbar .nav-link:focus { color: #fff; }
+.logo-tm { background: var(--turquesa); color: var(--navy); font-weight: 800; border-radius: .4rem; padding: .1rem .45rem; margin-right: .4rem; }
+
+.btn-accion { background: var(--naranja); color: var(--navy); font-weight: 700; border: 0; }
+.btn-accion:hover, .btn-accion:focus { background: #ffa04d; color: var(--navy); }
+.btn-borde { border: 2px solid #8fb4e8; color: #fff; font-weight: 600; }
+.btn-borde:hover { background: #fff; color: var(--navy); }
+:focus-visible { outline: 3px solid var(--naranja); outline-offset: 2px; }
+
+.hero { background: linear-gradient(160deg, var(--navy) 55%, #123a66); color: #fff; padding: 8rem 0 5rem; }
+.hero h1 { font-weight: 700; font-size: clamp(2rem, 4.5vw, 3.2rem); line-height: 1.15; }
+.hero .lead { color: #cfdcec; }
+.panel-hero { background: rgba(255,255,255,.07); border: 1px solid rgba(143,180,232,.35); border-radius: 1rem; padding: 1.75rem; }
+.panel-hero li { display: flex; gap: .75rem; padding: .55rem 0; }
+.panel-hero i { color: var(--turquesa); font-size: 1.25rem; }
+
+section { padding: 5rem 0; }
+.seccion-clara { background: var(--fondo); }
+.titulo-seccion { font-weight: 700; color: var(--navy); }
+
+.servicio { background: #fff; border: 1px solid #dde6f1; border-radius: .9rem; padding: 1.6rem; height: 100%; }
+.servicio .icono { width: 3rem; height: 3rem; display: grid; place-items: center; border-radius: .7rem; background: #e6f0ff; color: var(--azul); font-size: 1.5rem; margin-bottom: 1rem; }
+.servicio:nth-child(3n) .icono { background: #dff6f3; color: #0c8579; }
+
+.paso { border-left: 3px solid var(--turquesa); padding: .25rem 0 1.5rem 1.25rem; }
+.paso .n { font-family: 'Sora', sans-serif; font-weight: 700; color: var(--azul); }
+
+.form-control, .form-select { padding: .7rem .9rem; }
+.form-control:focus, .form-select:focus { border-color: var(--azul); box-shadow: 0 0 0 .2rem rgba(31,111,235,.2); }
+.trampa { position: absolute; left: -9999px; }
+
+footer { background: var(--navy); color: #cfdcec; padding: 2.5rem 0; }
+footer a { color: #fff; }
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (max-width: 767px) { .hero { padding-top: 6.5rem; } section { padding: 3.5rem 0; } }
